@@ -1,0 +1,10 @@
+# Kooza (AgriSmart AI) — FastAPI Hybrid RAG Backend Dependencies
+# Python 3.11 / 3.12 (Verified on Python 3.12.10)
+
+fastapi==0.136.1
+uvicorn==0.47.0
+pydantic==2.13.4
+chromadb==1.5.9
+google-genai==3.4.0
+python-dotenv>=1.0.0
+pytest==9.1.1
