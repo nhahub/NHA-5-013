@@ -1,0 +1,42 @@
+# --- Secrets & Environment ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+
+# --- Flutter / Dart ---
+kouza_app/kouza_app/.dart_tool/
+kouza_app/kouza_app/build/
+kouza_app/kouza_app/.flutter-plugins
+kouza_app/kouza_app/.flutter-plugins-dependencies
+kouza_app/kouza_app/.packages
+kouza_app/kouza_app/pubspec.lock.bak
+**/build/
+**/.dart_tool/
+**/.cxx/
+**/.gradle/
+
+# --- IDE / OS / Logs / Temp ---
+.idea/
+.vscode/
+*.iml
+*.log
+*.bak
+*.bak_*
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
